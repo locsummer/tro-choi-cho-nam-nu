@@ -5,18 +5,18 @@ struct VehicleSortingGameView: View {
     
     let totalLevels = 12
     let levelVehicles: [[(id: Int, name: String, emoji: String, type: TransportType)]] = [
-        [(1, "Ô tô", "🚗", .land), (2, "Máy bay", "✈️", .air)],
-        [(1, "Tàu thủy", "🚢", .water), (2, "Tàu hỏa", "🚂", .land)],
-        [(1, "Trực thăng", "🚁", .air), (2, "Thuyền", "⛵", .water)],
-        [(1, "Xe buýt", "🚌", .land), (2, "Tên lửa", "🚀", .air), (3, "Tàu ngầm", "🤿", .water)],
-        [(1, "Xe đạp", "🚲", .land), (2, "Khinh khí cầu", "🎈", .air), (3, "Cano", "🚤", .water)],
-        [(1, "Xe cứu hỏa", "🚒", .land), (2, "Đĩa bay", "🛸", .air), (3, "Du thuyền", "🛥️", .water)],
-        [(1, "Xe cảnh sát", "🚓", .land), (2, "Phản lực", "🛩️", .air), (3, "Phà", "⛴️", .water)],
-        [(1, "Máy kéo", "🚜", .land), (2, "Dù lượn", "🪂", .air), (3, "Kayak", "🛶", .water)],
-        [(1, "Xe cứu thương", "🚑", .land), (2, "Drone", "🚁", .air), (3, "Mô tô nước", "🚤", .water)],
-        [(1, "Taxi", "🚕", .land), (2, "Xe máy", "🛵", .land), (3, "Xe tải", "🚚", .land)],
-        [(1, "Máy bay", "✈️", .air), (2, "Trực thăng", "🚁", .air), (3, "Tên lửa", "🚀", .air)],
-        [(1, "Xe đua", "🏎️", .land), (2, "Máy bay", "✈️", .air), (3, "Tàu chiến", "🛳️", .water), (4, "Khinh khí cầu", "🎈", .air)]
+        [(1, "Car", "🚗", .land), (2, "Airplane", "✈️", .air)],
+        [(1, "Ship", "🚢", .water), (2, "Train", "🚂", .land)],
+        [(1, "Helicopter", "🚁", .air), (2, "Sailboat", "⛵", .water)],
+        [(1, "Bus", "🚌", .land), (2, "Rocket", "🚀", .air), (3, "Submarine", "🤿", .water)],
+        [(1, "Bicycle", "🚲", .land), (2, "Hot Air Balloon", "🎈", .air), (3, "Speedboat", "🚤", .water)],
+        [(1, "Fire Truck", "🚒", .land), (2, "UFO", "🛸", .air), (3, "Yacht", "🛥️", .water)],
+        [(1, "Police Car", "🚓", .land), (2, "Jet", "🛩️", .air), (3, "Ferry", "⛴️", .water)],
+        [(1, "Tractor", "🚜", .land), (2, "Paraglider", "🪂", .air), (3, "Kayak", "🛶", .water)],
+        [(1, "Ambulance", "🚑", .land), (2, "Drone", "🚁", .air), (3, "Jet Ski", "🚤", .water)],
+        [(1, "Taxi", "🚕", .land), (2, "Scooter", "🛵", .land), (3, "Truck", "🚚", .land)],
+        [(1, "Airplane", "✈️", .air), (2, "Helicopter", "🚁", .air), (3, "Rocket", "🚀", .air)],
+        [(1, "Race Car", "🏎️", .land), (2, "Airplane", "✈️", .air), (3, "Cruise Ship", "🛳️", .water), (4, "Hot Air Balloon", "🎈", .air)]
     ]
     
     @State private var currentLevel: Int = 1
@@ -50,10 +50,10 @@ struct VehicleSortingGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🚗 Phương Tiện Giao Thông")
+                        Text("🚗 Vehicles")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.1, green: 0.4, blue: 0.6))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.blue)
                     }

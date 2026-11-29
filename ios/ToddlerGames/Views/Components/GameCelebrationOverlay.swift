@@ -37,19 +37,19 @@ struct GameCelebrationOverlay: View {
                 }
                 .shadow(color: .orange.opacity(0.6), radius: 8)
                 
-                Text(isLastLevel ? "HOÀN THÀNH CHỦ ĐỀ! 🏆" : "BÉ GIỎI QUÁ! 🎉")
+                Text(isLastLevel ? "THEME COMPLETE! 🏆" : "GREAT JOB! 🎉")
                     .font(.system(size: 24, weight: .heavy, design: .rounded))
                     .foregroundColor(Color(red: 0.2, green: 0.2, blue: 0.4))
                 
                 // Level badge
-                Text("Màn \(currentLevel) / \(totalLevels)")
+                Text("Level \(currentLevel) / \(totalLevels)")
                     .font(.subheadline.bold())
                     .foregroundColor(.orange)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 6)
                     .background(Capsule().fill(Color.orange.opacity(0.15)))
                 
-                Text(isLastLevel ? "Bé đã xuất sắc vượt qua toàn bộ màn chơi!" : "Sẵn sàng cho thử thách tiếp theo chưa?")
+                Text(isLastLevel ? "You completed all \(totalLevels) levels!" : "Awesome! Ready for the next level?")
                     .font(.caption)
                     .foregroundColor(.secondary)
                     .multilineTextAlignment(.center)
@@ -61,7 +61,7 @@ struct GameCelebrationOverlay: View {
                         onNextLevel()
                     }) {
                         HStack {
-                            Text(isLastLevel ? "Chơi lại từ đầu" : "Sang Màn Tiếp Theo")
+                            Text(isLastLevel ? "Play Again from Start" : "Next Level")
                                 .font(.headline.bold())
                             Image(systemName: "arrow.right.circle.fill")
                                 .font(.title3)
@@ -80,7 +80,7 @@ struct GameCelebrationOverlay: View {
                         }) {
                             HStack {
                                 Image(systemName: "arrow.counterclockwise")
-                                Text("Chơi lại")
+                                Text("Replay")
                             }
                             .font(.subheadline.bold())
                             .foregroundColor(.blue)

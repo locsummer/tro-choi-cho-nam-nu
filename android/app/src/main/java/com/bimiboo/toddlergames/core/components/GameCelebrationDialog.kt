@@ -59,7 +59,7 @@ fun GameCelebrationDialog(
                     )
 
                     Text(
-                        text = if (isLastLevel) "HOÀN THÀNH CHỦ ĐỀ! 🏆" else "BÉ GIỎI QUÁ! 🎉",
+                        text = if (isLastLevel) "THEME COMPLETE! 🏆" else "GREAT JOB! 🎉",
                         fontWeight = FontWeight.Black,
                         fontSize = 22.sp,
                         color = Color(0xFF1E293B)
@@ -70,7 +70,7 @@ fun GameCelebrationDialog(
                         shape = RoundedCornerShape(12.dp)
                     ) {
                         Text(
-                            text = "Màn $currentLevel / $totalLevels",
+                            text = "Level $currentLevel / $totalLevels",
                             fontSize = 14.sp,
                             fontWeight = FontWeight.Bold,
                             color = Color(0xFFD97706),
@@ -79,19 +79,19 @@ fun GameCelebrationDialog(
                     }
 
                     Text(
-                        text = if (isLastLevel) "Bé đã vượt qua tất cả $totalLevels màn chơi!" else "Xuất sắc! Sẵn sàng cho màn tiếp theo chưa?",
+                        text = if (isLastLevel) "You completed all $totalLevels levels!" else "Awesome! Ready for the next level?",
                         fontSize = 13.sp,
                         color = Color.Gray
                     )
 
                     Spacer(modifier = Modifier.height(4.dp))
 
-                    // Buttons Action Row
+                    // Action buttons
                     Column(
                         modifier = Modifier.fillMaxWidth(),
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        // Nút Tiếp Tục (Sang màn tiếp theo)
+                        // Continue / Next Level button
                         Button(
                             onClick = {
                                 soundManager.playPop()
@@ -104,7 +104,7 @@ fun GameCelebrationDialog(
                             colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF10B981))
                         ) {
                             Text(
-                                text = if (isLastLevel) "Chơi lại từ đầu" else "Sang Màn Tiếp Theo",
+                                text = if (isLastLevel) "Play Again from Start" else "Next Level",
                                 fontSize = 16.sp,
                                 fontWeight = FontWeight.Bold
                             )
@@ -116,7 +116,7 @@ fun GameCelebrationDialog(
                             horizontalArrangement = Arrangement.spacedBy(10.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
-                            // Nút Chơi lại màn hiện tại
+                            // Replay current level button
                             OutlinedButton(
                                 onClick = {
                                     soundManager.playPop()
@@ -130,10 +130,10 @@ fun GameCelebrationDialog(
                             ) {
                                 Icon(Icons.Default.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
                                 Spacer(modifier = Modifier.width(4.dp))
-                                Text("Chơi lại", fontSize = 13.sp)
+                                Text("Replay", fontSize = 13.sp)
                             }
 
-                            // Nút Về Menu chính
+                            // Back to main menu button
                             Button(
                                 onClick = {
                                     soundManager.playPop()

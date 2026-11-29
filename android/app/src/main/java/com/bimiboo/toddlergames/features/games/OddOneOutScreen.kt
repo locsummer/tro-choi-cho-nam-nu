@@ -37,18 +37,18 @@ fun OddOneOutScreen(onBack: () -> Unit) {
 
     val levelQuestions = remember {
         listOf(
-            listOf(OddChoiceItem(1, "🍎", "Táo", false), OddChoiceItem(2, "🍎", "Táo", false), OddChoiceItem(3, "🍎", "Táo", false), OddChoiceItem(4, "🚗", "Ô tô", true)),
-            listOf(OddChoiceItem(1, "🐦", "Chim", false), OddChoiceItem(2, "🐟", "Cá", true), OddChoiceItem(3, "🐦", "Chim", false), OddChoiceItem(4, "🐦", "Chim", false)),
-            listOf(OddChoiceItem(1, "🔴", "Đỏ", false), OddChoiceItem(2, "🔴", "Đỏ", false), OddChoiceItem(3, "🟡", "Vàng", true), OddChoiceItem(4, "🔴", "Đỏ", false)),
-            listOf(OddChoiceItem(1, "🐱", "Mèo", false), OddChoiceItem(2, "🐱", "Mèo", false), OddChoiceItem(3, "🍌", "Chuối", true), OddChoiceItem(4, "🐱", "Mèo", false)),
-            listOf(OddChoiceItem(1, "🟦", "Vuông", false), OddChoiceItem(2, "⭐", "Sao", true), OddChoiceItem(3, "🟦", "Vuông", false), OddChoiceItem(4, "🟦", "Vuông", false)),
-            listOf(OddChoiceItem(1, "✈️", "Máy bay", false), OddChoiceItem(2, "✈️", "Máy bay", false), OddChoiceItem(3, "✈️", "Máy bay", false), OddChoiceItem(4, "🚢", "Tàu thủy", true)),
-            listOf(OddChoiceItem(1, "🐶", "Chó", false), OddChoiceItem(2, "🍦", "Kem", true), OddChoiceItem(3, "🐶", "Chó", false), OddChoiceItem(4, "🐶", "Chó", false)),
-            listOf(OddChoiceItem(1, "🌸", "Hoa", false), OddChoiceItem(2, "🌸", "Hoa", false), OddChoiceItem(3, "🐸", "Ếch", true), OddChoiceItem(4, "🌸", "Hoa", false)),
-            listOf(OddChoiceItem(1, "🎈", "Bóng bay", false), OddChoiceItem(2, "🎈", "Bóng bay", false), OddChoiceItem(3, "🍕", "Pizza", true), OddChoiceItem(4, "🎈", "Bóng bay", false)),
-            listOf(OddChoiceItem(1, "🎩", "Mũ", false), OddChoiceItem(2, "🌲", "Cây", true), OddChoiceItem(3, "🎩", "Mũ", false), OddChoiceItem(4, "🎩", "Mũ", false)),
-            listOf(OddChoiceItem(1, "🍬", "Kẹo", false), OddChoiceItem(2, "🔑", "Chìa khóa", true), OddChoiceItem(3, "🍬", "Kẹo", false), OddChoiceItem(4, "🍬", "Kẹo", false)),
-            listOf(OddChoiceItem(1, "⭐", "Sao", false), OddChoiceItem(2, "⭐", "Sao", false), OddChoiceItem(3, "⭐", "Sao", false), OddChoiceItem(4, "💖", "Tim", true))
+            listOf(OddChoiceItem(1, "🍎", "Apple", false), OddChoiceItem(2, "🍎", "Apple", false), OddChoiceItem(3, "🍎", "Apple", false), OddChoiceItem(4, "🚗", "Car", true)),
+            listOf(OddChoiceItem(1, "🐦", "Bird", false), OddChoiceItem(2, "🐟", "Fish", true), OddChoiceItem(3, "🐦", "Bird", false), OddChoiceItem(4, "🐦", "Bird", false)),
+            listOf(OddChoiceItem(1, "🔴", "Red", false), OddChoiceItem(2, "🔴", "Red", false), OddChoiceItem(3, "🟡", "Yellow", true), OddChoiceItem(4, "🔴", "Red", false)),
+            listOf(OddChoiceItem(1, "🐱", "Cat", false), OddChoiceItem(2, "🐱", "Cat", false), OddChoiceItem(3, "🍌", "Banana", true), OddChoiceItem(4, "🐱", "Cat", false)),
+            listOf(OddChoiceItem(1, "🟦", "Square", false), OddChoiceItem(2, "⭐", "Star", true), OddChoiceItem(3, "🟦", "Square", false), OddChoiceItem(4, "🟦", "Square", false)),
+            listOf(OddChoiceItem(1, "✈️", "Airplane", false), OddChoiceItem(2, "✈️", "Airplane", false), OddChoiceItem(3, "✈️", "Airplane", false), OddChoiceItem(4, "🚢", "Ship", true)),
+            listOf(OddChoiceItem(1, "🐶", "Dog", false), OddChoiceItem(2, "🍦", "Ice Cream", true), OddChoiceItem(3, "🐶", "Dog", false), OddChoiceItem(4, "🐶", "Dog", false)),
+            listOf(OddChoiceItem(1, "🌸", "Flower", false), OddChoiceItem(2, "🌸", "Flower", false), OddChoiceItem(3, "🐸", "Frog", true), OddChoiceItem(4, "🌸", "Flower", false)),
+            listOf(OddChoiceItem(1, "🎈", "Balloon", false), OddChoiceItem(2, "🎈", "Balloon", false), OddChoiceItem(3, "🍕", "Pizza", true), OddChoiceItem(4, "🎈", "Balloon", false)),
+            listOf(OddChoiceItem(1, "🎩", "Hat", false), OddChoiceItem(2, "🌲", "Tree", true), OddChoiceItem(3, "🎩", "Hat", false), OddChoiceItem(4, "🎩", "Hat", false)),
+            listOf(OddChoiceItem(1, "🍬", "Candy", false), OddChoiceItem(2, "🔑", "Key", true), OddChoiceItem(3, "🍬", "Candy", false), OddChoiceItem(4, "🍬", "Candy", false)),
+            listOf(OddChoiceItem(1, "⭐", "Star", false), OddChoiceItem(2, "⭐", "Star", false), OddChoiceItem(3, "⭐", "Star", false), OddChoiceItem(4, "💖", "Heart", true))
         )
     }
 
@@ -97,13 +97,13 @@ fun OddOneOutScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🔍 Tìm Hình Khác Biệt",
+                        text = "🔍 Odd One Out",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF9D174D)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFFDB2777)
@@ -131,7 +131,7 @@ fun OddOneOutScreen(onBack: () -> Unit) {
                 shadowElevation = 4.dp
             ) {
                 Text(
-                    text = "Hình nào khác với các hình còn lại? 🤔",
+                    text = "Which one is different from the rest? 🤔",
                     fontSize = 15.sp,
                     fontWeight = FontWeight.Bold,
                     color = Color(0xFF831843),
@@ -173,7 +173,7 @@ fun OddOneOutScreen(onBack: () -> Unit) {
                                     soundManager.playSuccess()
                                     showCelebration = true
                                 } else {
-                                    // SAI: Bấm vào hình thường -> Báo đỏ, âm thanh lỗi, rung và cho làm lại
+                                    // WRONG: Tapped a matching item -> highlight red, play error sound, vibrate, and let user retry
                                     soundManager.playError()
                                     errorItemId = item.id
                                     coroutineScope.launch {

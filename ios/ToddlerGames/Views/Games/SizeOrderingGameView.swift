@@ -37,10 +37,10 @@ struct SizeOrderingGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("📏 Xếp Kích Thước")
+                        Text("📏 Size Ordering")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.2, green: 0.45, blue: 0.25))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.green)
                     }
@@ -148,9 +148,9 @@ struct SizeOrderingGameView: View {
     
     private func rankTitle(_ rank: Int) -> String {
         switch rank {
-        case 1: return "Nhỏ"
-        case 2: return "Vừa"
-        default: return "Lớn"
+        case 1: return "Small"
+        case 2: return "Medium"
+        default: return "Large"
         }
     }
     
@@ -172,7 +172,7 @@ struct SizeOrderingGameView: View {
                 }
             }
         } else {
-            // SAI: Chọn sai thứ tự kích thước -> Báo đỏ, âm thanh lỗi, rung và làm lại
+            // WRONG: Selected out of size order -> highlight red, play error sound, vibrate, and retry
             SoundManager.shared.playErrorSound()
             errorSizeId = item.id
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {

@@ -47,10 +47,10 @@ struct OddOneOutGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🔍 Tìm Hình Khác Biệt")
+                        Text("🔍 Odd One Out")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.6, green: 0.1, blue: 0.35))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.pink)
                     }
@@ -71,7 +71,7 @@ struct OddOneOutGameView: View {
                 
                 Spacer()
                 
-                Text("Hình nào khác với các hình còn lại? 🤔")
+                Text("Which one is different from the rest? 🤔")
                     .font(.system(size: 16, weight: .bold, design: .rounded))
                     .foregroundColor(Color(red: 0.5, green: 0.1, blue: 0.3))
                     .padding(.horizontal, 20)

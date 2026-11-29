@@ -55,9 +55,9 @@ final class SoundManager: ObservableObject {
     
     func playErrorSound() {
         guard !isMuted else { return }
-        // Rung cảnh báo lỗi mạnh
+        // Strong error haptic feedback
         triggerHaptic(type: .error)
-        // Âm thanh 'Bloop/Error buzz' cảnh báo khi làm sai
+        // 'Bloop/Error buzz' sound to indicate an error
         AudioServicesPlaySystemSound(1053)
     }
     

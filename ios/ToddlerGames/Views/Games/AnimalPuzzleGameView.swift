@@ -5,18 +5,18 @@ struct AnimalPuzzleGameView: View {
     
     let totalLevels = 12
     let levelPuzzles: [[(id: Int, name: String, icon: String)]] = [
-        [(1, "Sư tử", "🦁"), (2, "Voi con", "🐘"), (3, "Hươu cao cổ", "🦒"), (4, "Khỉ con", "🐒")],
-        [(1, "Bò sữa", "🐄"), (2, "Chú heo", "🐖"), (3, "Cừu con", "🐑"), (4, "Gà trống", "🐓")],
-        [(1, "Cá voi", "🐳"), (2, "Cá heo", "🐬"), (3, "Bạch tuộc", "🐙"), (4, "Cua biển", "🦀")],
-        [(1, "Gấu nâu", "🐻"), (2, "Cáo đỏ", "🦊"), (3, "Thỏ trắng", "🐇"), (4, "Sóc con", "🐿️")],
-        [(1, "Cún con", "🐶"), (2, "Mèo con", "🐱"), (3, "Chuột hamster", "🐹"), (4, "Vẹt xanh", "🦜")],
-        [(1, "Cú mèo", "🦉"), (2, "Hồng hạc", "🦩"), (3, "Đại bàng", "🦅"), (4, "Vịt con", "🦆")],
-        [(1, "Bướm hoa", "🦋"), (2, "Ong mật", "🐝"), (3, "Bọ rùa", "🐞"), (4, "Ốc sên", "🐌")],
-        [(1, "Chim cánh cụt", "🐧"), (2, "Gấu bắc cực", "🐻‍❄️"), (3, "Hải cẩu", "🦭"), (4, "Tuần lộc", "🦌")],
-        [(1, "Ngựa vằn", "🦓"), (2, "Hà mã", "🦛"), (3, "Tê giác", "🦏"), (4, "Báo gấm", "🐆")],
-        [(1, "Khủng long T-Rex", "🦖"), (2, "Cổ dài", "🦕"), (3, "Rồng lửa", "🐉"), (4, "Trứng", "🥚")],
-        [(1, "Ếch xanh", "🐸"), (2, "Rùa biển", "🐢"), (3, "Tắc kè", "🦎"), (4, "Cá sấu", "🐊")],
-        [(1, "Kỳ lân", "🦄"), (2, "Gấu trúc", "🐼"), (3, "Koala", "🐨"), (4, "Hổ con", "🐯")]
+        [(1, "Lion", "🦁"), (2, "Elephant", "🐘"), (3, "Giraffe", "🦒"), (4, "Monkey", "🐒")],
+        [(1, "Cow", "🐄"), (2, "Pig", "🐖"), (3, "Sheep", "🐑"), (4, "Rooster", "🐓")],
+        [(1, "Whale", "🐳"), (2, "Dolphin", "🐬"), (3, "Octopus", "🐙"), (4, "Crab", "🦀")],
+        [(1, "Bear", "🐻"), (2, "Fox", "🦊"), (3, "Rabbit", "🐇"), (4, "Squirrel", "🐿️")],
+        [(1, "Puppy", "🐶"), (2, "Kitten", "🐱"), (3, "Hamster", "🐹"), (4, "Parrot", "🦜")],
+        [(1, "Owl", "🦉"), (2, "Flamingo", "🦩"), (3, "Eagle", "🦅"), (4, "Duck", "🦆")],
+        [(1, "Butterfly", "🦋"), (2, "Bee", "🐝"), (3, "Ladybug", "🐞"), (4, "Snail", "🐌")],
+        [(1, "Penguin", "🐧"), (2, "Polar Bear", "🐻‍❄️"), (3, "Seal", "🦭"), (4, "Reindeer", "🦌")],
+        [(1, "Zebra", "🦓"), (2, "Hippo", "🦛"), (3, "Rhino", "🦏"), (4, "Leopard", "🐆")],
+        [(1, "T-Rex", "🦖"), (2, "Brontosaurus", "🦕"), (3, "Dragon", "🐉"), (4, "Dino Egg", "🥚")],
+        [(1, "Frog", "🐸"), (2, "Turtle", "🐢"), (3, "Lizard", "🦎"), (4, "Crocodile", "🐊")],
+        [(1, "Unicorn", "🦄"), (2, "Panda", "🐼"), (3, "Koala", "🐨"), (4, "Tiger", "🐯")]
     ]
     
     @State private var currentLevel: Int = 1
@@ -50,10 +50,10 @@ struct AnimalPuzzleGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🧩 Ghép Đôi Động Vật")
+                        Text("🧩 Animal Puzzle")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.5, green: 0.35, blue: 0.1))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.orange)
                     }

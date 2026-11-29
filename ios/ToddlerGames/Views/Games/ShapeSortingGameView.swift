@@ -54,10 +54,10 @@ struct ShapeSortingGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🟡 Hình Khối")
+                        Text("🟡 Shape Sorting")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.3, green: 0.3, blue: 0.5))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.pink)
                     }
@@ -188,7 +188,7 @@ struct ShapeSortingGameView: View {
                 }
             }
         } else {
-            // SAI: Báo đỏ, âm thanh lỗi, rung và bật về vị trí cũ để làm lại
+            // WRONG: Highlight red, play error sound, vibrate, and snap back to try again
             SoundManager.shared.playErrorSound()
             errorShapeId = item.id
             withAnimation(.spring(response: 0.4, dampingFraction: 0.6)) {

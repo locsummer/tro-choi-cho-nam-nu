@@ -50,10 +50,10 @@ struct ColorMatchingGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🎨 Phân Loại Màu")
+                        Text("🎨 Color Matching")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.25, green: 0.35, blue: 0.55))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.blue)
                     }
@@ -185,7 +185,7 @@ struct ColorMatchingGameView: View {
                 }
             }
         } else {
-            // SAI: Báo đỏ, âm thanh lỗi, rung và bật về vị trí cũ
+            // WRONG: Highlight red, play error sound, vibrate, and snap back
             SoundManager.shared.playErrorSound()
             errorColorId = item.id
             withAnimation(.spring(response: 0.4, dampingFraction: 0.6)) {

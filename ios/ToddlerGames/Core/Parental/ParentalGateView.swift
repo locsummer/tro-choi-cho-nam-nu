@@ -21,12 +21,12 @@ struct ParentalGateView: View {
                     Image(systemName: "lock.shield.fill")
                         .foregroundColor(.orange)
                         .font(.title)
-                    Text("Dành cho phụ huynh")
+                    Text("For Parents")
                         .font(.system(size: 22, weight: .bold, design: .rounded))
                         .foregroundColor(.primary)
                 }
                 
-                Text("Vui lòng giải phép tính sau để tiếp tục:")
+                Text("Please solve this math problem to continue:")
                     .font(.subheadline)
                     .foregroundColor(.secondary)
                     .multilineTextAlignment(.center)
@@ -45,7 +45,7 @@ struct ParentalGateView: View {
                     .cornerRadius(12)
                 
                 if showError {
-                    Text("Chưa chính xác, hãy thử lại nhé!")
+                    Text("Incorrect, please try again!")
                         .font(.footnote)
                         .foregroundColor(.red)
                 }
@@ -92,7 +92,7 @@ struct ParentalGateView: View {
                 }
                 .padding(.horizontal, 10)
                 
-                Button("Hủy bỏ") {
+                Button("Cancel") {
                     dismiss()
                 }
                 .foregroundColor(.secondary)

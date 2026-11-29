@@ -49,10 +49,10 @@ struct CountingGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🎈 Bé Học Đếm")
+                        Text("🎈 Counting")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.35, green: 0.25, blue: 0.55))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.purple)
                     }
@@ -72,7 +72,7 @@ struct CountingGameView: View {
                 .padding(.top, 10)
                 
                 // Big Counter Display
-                Text("Đã đếm: \(countedCount) / \(targetCount)")
+                Text("Counted: \(countedCount) / \(targetCount)")
                     .font(.system(size: 24, weight: .heavy, design: .rounded))
                     .foregroundColor(.purple)
                     .padding(.horizontal, 24)
@@ -108,7 +108,7 @@ struct CountingGameView: View {
                 
                 Spacer()
                 
-                Text("Chạm vào từng hình để đếm nhé! 👇")
+                Text("Tap each item to count! 👇")
                     .font(.caption.bold())
                     .foregroundColor(Color.gray.opacity(0.8))
                     .padding(.bottom, 24)

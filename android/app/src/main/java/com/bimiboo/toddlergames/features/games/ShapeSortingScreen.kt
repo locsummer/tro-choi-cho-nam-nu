@@ -103,13 +103,13 @@ fun ShapeSortingScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🟡 Hình Khối",
+                        text = "🟡 Shape Sorting",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF334155)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFFE11D48)
@@ -207,7 +207,7 @@ fun ShapeSortingScreen(onBack: () -> Unit) {
                                                     showCelebration = true
                                                 }
                                             } else {
-                                                // SAI: Báo đỏ, âm thanh lỗi, rung và bật về vị trí cũ để làm lại
+                                                // WRONG: Highlight red, play error sound, vibrate, and snap back to try again
                                                 soundManager.playError()
                                                 errorItemId = item.id
                                                 coroutineScope.launch {

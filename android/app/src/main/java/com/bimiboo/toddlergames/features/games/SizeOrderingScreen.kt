@@ -42,9 +42,9 @@ fun SizeOrderingScreen(onBack: () -> Unit) {
 
     val sizeItemsInitial = remember(currentLevel) {
         listOf(
-            SizeItem("1_$currentLevel", 1, "Nhỏ", currentEmoji),
-            SizeItem("2_$currentLevel", 2, "Vừa", currentEmoji),
-            SizeItem("3_$currentLevel", 3, "Lớn", currentEmoji)
+            SizeItem("1_$currentLevel", 1, "Small", currentEmoji),
+            SizeItem("2_$currentLevel", 2, "Medium", currentEmoji),
+            SizeItem("3_$currentLevel", 3, "Large", currentEmoji)
         )
     }
 
@@ -60,9 +60,9 @@ fun SizeOrderingScreen(onBack: () -> Unit) {
         placedSlots = listOf(null, null, null)
         val emoji = levelEmojis[(level - 1) % levelEmojis.size]
         availableItems = listOf(
-            SizeItem("1_$level", 1, "Nhỏ", emoji),
-            SizeItem("2_$level", 2, "Vừa", emoji),
-            SizeItem("3_$level", 3, "Lớn", emoji)
+            SizeItem("1_$level", 1, "Small", emoji),
+            SizeItem("2_$level", 2, "Medium", emoji),
+            SizeItem("3_$level", 3, "Large", emoji)
         ).shuffled()
     }
 
@@ -97,13 +97,13 @@ fun SizeOrderingScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "📏 Xếp Kích Thước",
+                        text = "📏 Size Ordering",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF1E293B)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFF16A34A)
@@ -167,9 +167,9 @@ fun SizeOrderingScreen(onBack: () -> Unit) {
 
                         Text(
                             text = when (slotRank) {
-                                1 -> "Nhỏ"
-                                2 -> "Vừa"
-                                else -> "Lớn"
+                                1 -> "Small"
+                                2 -> "Medium"
+                                else -> "Large"
                             },
                             fontSize = 11.sp,
                             fontWeight = FontWeight.SemiBold,
@@ -224,7 +224,7 @@ fun SizeOrderingScreen(onBack: () -> Unit) {
                                             showCelebration = true
                                         }
                                     } else {
-                                        // SAI: Bấm sai thứ tự kích thước -> Báo đỏ, kêu âm thanh sai
+                                        // WRONG: Tapped out of size order -> highlight red and play error sound
                                         soundManager.playError()
                                         errorItemId = item.id
                                         coroutineScope.launch {

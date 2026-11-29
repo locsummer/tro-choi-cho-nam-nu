@@ -6,7 +6,7 @@ struct MainMenuView: View {
     @State private var showParentalGate: Bool = false
     @State private var showSettings: Bool = false
     
-    // Cột hiển thị: cố định 2 cột đều nhau chuẩn giao diện như Android
+    // Grid columns: fixed 2 equal columns matching the Android layout
     let columns = [
         GridItem(.flexible(), spacing: 14),
         GridItem(.flexible(), spacing: 14)
@@ -47,7 +47,7 @@ struct MainMenuView: View {
                         HStack(spacing: 6) {
                             Image(systemName: "lock.fill")
                                 .font(.system(size: 13, weight: .bold))
-                            Text("Phụ huynh")
+                            Text("Parents")
                                 .font(.system(size: 14, weight: .bold, design: .rounded))
                         }
                         .foregroundColor(.white)
@@ -65,11 +65,11 @@ struct MainMenuView: View {
                     Text("🐻 ✨ 🎈")
                         .font(.system(size: 32))
                     
-                    Text("Trò Chơi Cho Bé")
+                    Text("Toddler Games")
                         .font(.system(size: 26, weight: .heavy, design: .rounded))
                         .foregroundColor(Color(red: 0.22, green: 0.25, blue: 0.42))
                     
-                    Text("8 Chủ Đề • Mỗi Chủ Đề 12 Màn Chơi")
+                    Text("8 Themes • 12 Levels Each")
                         .font(.system(size: 13, weight: .bold, design: .rounded))
                         .foregroundColor(Color(red: 0.15, green: 0.55, blue: 0.95))
                 }
@@ -142,7 +142,7 @@ struct GameCardView: View {
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
                 
-                Text(game.englishTitle)
+                Text(game.subtitle)
                     .font(.system(size: 11, weight: .medium))
                     .foregroundColor(Color.gray)
                     .lineLimit(1)
@@ -181,37 +181,37 @@ struct ParentSettingsView: View {
     var body: some View {
         NavigationView {
             Form {
-                Section(header: Text("Âm thanh & Hiệu ứng")) {
-                    Toggle("Nhạc nền & Hiệu ứng âm thanh", isOn: .constant(true))
-                    Toggle("Rung phản hồi (Haptics)", isOn: .constant(true))
+                Section(header: Text("Audio & Effects")) {
+                    Toggle("Music & Sound Effects", isOn: .constant(true))
+                    Toggle("Haptic Feedback", isOn: .constant(true))
                 }
                 
-                Section(header: Text("Thông tin ứng dụng")) {
+                Section(header: Text("App Information")) {
                     HStack {
-                        Text("Phiên bản")
+                        Text("Version")
                         Spacer()
                         Text("1.2.0")
                             .foregroundColor(.secondary)
                     }
                     HStack {
-                        Text("Tổng số trò chơi")
+                        Text("Total Games")
                         Spacer()
-                        Text("8 chủ đề (96 màn chơi)")
+                        Text("8 themes (96 levels)")
                             .foregroundColor(.secondary)
                     }
                     HStack {
-                        Text("Độ tuổi phù hợp")
+                        Text("Recommended Age")
                         Spacer()
-                        Text("2 – 5 tuổi")
+                        Text("2 – 5 years")
                             .foregroundColor(.secondary)
                     }
                 }
             }
-            .navigationTitle("Cài Đặt Phụ Huynh")
+            .navigationTitle("Parental Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
-                    Button("Đóng") {
+                    Button("Close") {
                         dismiss()
                     }
                 }

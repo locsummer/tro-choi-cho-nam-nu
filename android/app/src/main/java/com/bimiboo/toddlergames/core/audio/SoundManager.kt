@@ -68,10 +68,10 @@ class SoundManager private constructor(private val context: Context) {
     }
 
     fun playError() {
-        // Rung cảnh báo lỗi 2 nhịp nhanh
+        // Trigger a quick double-pulse error vibration
         triggerErrorHaptic()
         if (!isMuted) {
-            // Âm thanh 'Boing/Uh-oh' trầm cảnh báo sai
+            // Low 'Boing/Uh-oh' tone to indicate an error
             toneGenerator?.startTone(ToneGenerator.TONE_PROP_NACK, 180)
         }
     }

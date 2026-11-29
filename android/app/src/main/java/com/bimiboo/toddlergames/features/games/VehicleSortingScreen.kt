@@ -39,18 +39,18 @@ fun VehicleSortingScreen(onBack: () -> Unit) {
 
     val levelVehicles = remember {
         listOf(
-            listOf(VehicleItem(1, "Ô tô", "🚗", VehicleType.LAND), VehicleItem(2, "Máy bay", "✈️", VehicleType.AIR)),
-            listOf(VehicleItem(1, "Tàu thủy", "🚢", VehicleType.WATER), VehicleItem(2, "Tàu hỏa", "🚂", VehicleType.LAND)),
-            listOf(VehicleItem(1, "Trực thăng", "🚁", VehicleType.AIR), VehicleItem(2, "Thuyền buồm", "⛵", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Xe buýt", "🚌", VehicleType.LAND), VehicleItem(2, "Tên lửa", "🚀", VehicleType.AIR), VehicleItem(3, "Tàu ngầm", "🤿", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Xe đạp", "🚲", VehicleType.LAND), VehicleItem(2, "Khinh khí cầu", "🎈", VehicleType.AIR), VehicleItem(3, "Cano", "🚤", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Xe cứu hỏa", "🚒", VehicleType.LAND), VehicleItem(2, "Đĩa bay", "🛸", VehicleType.AIR), VehicleItem(3, "Du thuyền", "🛥️", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Xe cảnh sát", "🚓", VehicleType.LAND), VehicleItem(2, "Phản lực", "🛩️", VehicleType.AIR), VehicleItem(3, "Phà biển", "⛴️", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Máy kéo", "🚜", VehicleType.LAND), VehicleItem(2, "Dù lượn", "🪂", VehicleType.AIR), VehicleItem(3, "Thuyền kayak", "🛶", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Xe cứu thương", "🚑", VehicleType.LAND), VehicleItem(2, "Drone", "🚁", VehicleType.AIR), VehicleItem(3, "Mô tô nước", "🚤", VehicleType.WATER)),
-            listOf(VehicleItem(1, "Taxi", "🚕", VehicleType.LAND), VehicleItem(2, "Xe máy", "🛵", VehicleType.LAND), VehicleItem(3, "Xe tải", "🚚", VehicleType.LAND)),
-            listOf(VehicleItem(1, "Máy bay", "✈️", VehicleType.AIR), VehicleItem(2, "Trực thăng", "🚁", VehicleType.AIR), VehicleItem(3, "Tên lửa", "🚀", VehicleType.AIR)),
-            listOf(VehicleItem(1, "Xe đua", "🏎️", VehicleType.LAND), VehicleItem(2, "Máy bay", "✈️", VehicleType.AIR), VehicleItem(3, "Tàu chiến", "🛳️", VehicleType.WATER), VehicleItem(4, "Khinh khí cầu", "🎈", VehicleType.AIR))
+            listOf(VehicleItem(1, "Car", "🚗", VehicleType.LAND), VehicleItem(2, "Airplane", "✈️", VehicleType.AIR)),
+            listOf(VehicleItem(1, "Ship", "🚢", VehicleType.WATER), VehicleItem(2, "Train", "🚂", VehicleType.LAND)),
+            listOf(VehicleItem(1, "Helicopter", "🚁", VehicleType.AIR), VehicleItem(2, "Sailboat", "⛵", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Bus", "🚌", VehicleType.LAND), VehicleItem(2, "Rocket", "🚀", VehicleType.AIR), VehicleItem(3, "Submarine", "🤿", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Bicycle", "🚲", VehicleType.LAND), VehicleItem(2, "Hot Air Balloon", "🎈", VehicleType.AIR), VehicleItem(3, "Speedboat", "🚤", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Fire Truck", "🚒", VehicleType.LAND), VehicleItem(2, "UFO", "🛸", VehicleType.AIR), VehicleItem(3, "Yacht", "🛥️", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Police Car", "🚓", VehicleType.LAND), VehicleItem(2, "Jet", "🛩️", VehicleType.AIR), VehicleItem(3, "Ferry", "⛴️", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Tractor", "🚜", VehicleType.LAND), VehicleItem(2, "Paraglider", "🪂", VehicleType.AIR), VehicleItem(3, "Kayak", "🛶", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Ambulance", "🚑", VehicleType.LAND), VehicleItem(2, "Drone", "🚁", VehicleType.AIR), VehicleItem(3, "Jet Ski", "🚤", VehicleType.WATER)),
+            listOf(VehicleItem(1, "Taxi", "🚕", VehicleType.LAND), VehicleItem(2, "Scooter", "🛵", VehicleType.LAND), VehicleItem(3, "Truck", "🚚", VehicleType.LAND)),
+            listOf(VehicleItem(1, "Airplane", "✈️", VehicleType.AIR), VehicleItem(2, "Helicopter", "🚁", VehicleType.AIR), VehicleItem(3, "Rocket", "🚀", VehicleType.AIR)),
+            listOf(VehicleItem(1, "Race Car", "🏎️", VehicleType.LAND), VehicleItem(2, "Airplane", "✈️", VehicleType.AIR), VehicleItem(3, "Cruise Ship", "🛳️", VehicleType.WATER), VehicleItem(4, "Hot Air Balloon", "🎈", VehicleType.AIR))
         )
     }
 
@@ -101,13 +101,13 @@ fun VehicleSortingScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🚗 Phương Tiện Giao Thông",
+                        text = "🚗 Vehicles",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF0369A1)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFF0284C7)
@@ -212,7 +212,7 @@ fun VehicleSortingScreen(onBack: () -> Unit) {
                                                     showCelebration = true
                                                 }
                                             } else {
-                                                // SAI: Báo đỏ, âm thanh lỗi, rung và bật về vị trí cũ để làm lại
+                                                // WRONG: Highlight red, play error sound, vibrate, and snap back to try again
                                                 soundManager.playError()
                                                 errorVehicleId = vehicle.id
                                                 coroutineScope.launch {

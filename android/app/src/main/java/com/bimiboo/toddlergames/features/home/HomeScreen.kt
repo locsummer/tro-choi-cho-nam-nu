@@ -90,7 +90,7 @@ fun HomeScreen(
                         modifier = Modifier.size(16.dp)
                     )
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("Phụ huynh", fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    Text("Parents", fontSize = 13.sp, fontWeight = FontWeight.Bold)
                 }
             }
 
@@ -100,14 +100,14 @@ fun HomeScreen(
             Text("🐻 ✨ 🎈", fontSize = 32.sp)
 
             Text(
-                text = "Trò Chơi Cho Bé",
+                text = "Toddler Games",
                 fontSize = 26.sp,
                 fontWeight = FontWeight.Black,
                 color = Color(0xFF1E293B)
             )
 
             Text(
-                text = "8 Chủ Đề • Mỗi Chủ Đề 12 Màn Chơi",
+                text = "8 Themes • 12 Levels Each",
                 fontSize = 12.sp,
                 color = Color(0xFF0284C7),
                 fontWeight = FontWeight.Bold
@@ -147,18 +147,18 @@ fun HomeScreen(
         if (showParentalSettings) {
             AlertDialog(
                 onDismissRequest = { showParentalSettings = false },
-                title = { Text("Cài Đặt Dành Cho Phụ Huynh", fontWeight = FontWeight.Bold) },
+                title = { Text("Parental Settings", fontWeight = FontWeight.Bold) },
                 text = {
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Text("• Phiên bản: 1.2.0")
-                        Text("• Tổng số trò chơi: 8 chủ đề (96 màn chơi)")
-                        Text("• Độ tuổi: 2 - 5 tuổi (Trẻ mầm non)")
-                        Text("• Chế độ: Tự động chuyển màn tiếp theo khi hoàn thành.")
+                        Text("• Version: 1.2.0")
+                        Text("• Total games: 8 themes (96 levels)")
+                        Text("• Recommended age: 2 - 5 years (Preschool)")
+                        Text("• Mode: Automatically advance to the next level upon completion.")
                     }
                 },
                 confirmButton = {
                     Button(onClick = { showParentalSettings = false }) {
-                        Text("Đóng")
+                        Text("Close")
                     }
                 }
             )

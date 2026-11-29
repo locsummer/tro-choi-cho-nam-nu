@@ -15,28 +15,19 @@ enum GameType: String, CaseIterable, Identifiable {
     
     var title: String {
         switch self {
-        case .shapes: return "Hình Khối"
-        case .colors: return "Màu Sắc"
-        case .sizes: return "Kích Thước"
-        case .puzzle: return "Ghép Hình"
-        case .counting: return "Tập Đếm"
-        case .feedAnimal: return "Bé Cho Ăn"
-        case .vehicles: return "Phương Tiện"
-        case .oddOneOut: return "Tìm Khác Biệt"
+        case .shapes: return "Shape Sorting"
+        case .colors: return "Color Matching"
+        case .sizes: return "Size Ordering"
+        case .puzzle: return "Animal Puzzle"
+        case .counting: return "Counting"
+        case .feedAnimal: return "Feed Animals"
+        case .vehicles: return "Vehicles"
+        case .oddOneOut: return "Odd One Out"
         }
     }
     
-    var englishTitle: String {
-        switch self {
-        case .shapes: return "Shapes (12 màn)"
-        case .colors: return "Colors (12 màn)"
-        case .sizes: return "Sizes (12 màn)"
-        case .puzzle: return "Puzzles (12 màn)"
-        case .counting: return "Counting (12 màn)"
-        case .feedAnimal: return "Feed Pets (12 màn)"
-        case .vehicles: return "Vehicles (12 màn)"
-        case .oddOneOut: return "Odd One (12 màn)"
-        }
+    var subtitle: String {
+        return "12 Levels"
     }
     
     var emoji: String {
@@ -83,14 +74,14 @@ enum ShapeType: String, CaseIterable, Identifiable {
     
     var name: String {
         switch self {
-        case .circle: return "Hình tròn"
-        case .square: return "Hình vuông"
-        case .triangle: return "Hình tam giác"
-        case .star: return "Ngôi sao"
-        case .heart: return "Trái tim"
-        case .diamond: return "Hình thoi"
-        case .moon: return "Mặt trăng"
-        case .cloud: return "Đám mây"
+        case .circle: return "Circle"
+        case .square: return "Square"
+        case .triangle: return "Triangle"
+        case .star: return "Star"
+        case .heart: return "Heart"
+        case .diamond: return "Diamond"
+        case .moon: return "Moon"
+        case .cloud: return "Cloud"
         }
     }
     
@@ -122,13 +113,13 @@ enum GameColor: String, CaseIterable, Identifiable {
     
     var name: String {
         switch self {
-        case .red: return "Đỏ"
-        case .blue: return "Xanh"
-        case .yellow: return "Vàng"
-        case .green: return "Lục"
-        case .purple: return "Tím"
-        case .orange: return "Cam"
-        case .pink: return "Hồng"
+        case .red: return "Red"
+        case .blue: return "Blue"
+        case .yellow: return "Yellow"
+        case .green: return "Green"
+        case .purple: return "Purple"
+        case .orange: return "Orange"
+        case .pink: return "Pink"
         }
     }
     
@@ -185,9 +176,9 @@ enum TransportType: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var name: String {
         switch self {
-        case .land: return "Đường bộ"
-        case .air: return "Đường bay"
-        case .water: return "Đường thủy"
+        case .land: return "Land"
+        case .air: return "Air"
+        case .water: return "Water"
         }
     }
     var emoji: String {

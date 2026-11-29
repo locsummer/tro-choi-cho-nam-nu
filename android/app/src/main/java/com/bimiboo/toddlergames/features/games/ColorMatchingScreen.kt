@@ -102,13 +102,13 @@ fun ColorMatchingScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🎨 Phân Loại Màu",
+                        text = "🎨 Color Matching",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF1E293B)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFF0284C7)
@@ -211,7 +211,7 @@ fun ColorMatchingScreen(onBack: () -> Unit) {
                                                     showCelebration = true
                                                 }
                                             } else {
-                                                // SAI: Báo đỏ, âm thanh lỗi, rung và bật về vị trí cũ để làm lại
+                                                // WRONG: Highlight red, play error sound, vibrate, and snap back to try again
                                                 soundManager.playError()
                                                 errorItemId = item.id
                                                 coroutineScope.launch {

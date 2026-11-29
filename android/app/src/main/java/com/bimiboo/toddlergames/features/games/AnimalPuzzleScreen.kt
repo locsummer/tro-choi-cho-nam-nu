@@ -33,29 +33,29 @@ fun AnimalPuzzleScreen(onBack: () -> Unit) {
     val levelPuzzles = remember {
         listOf(
             // Level 1: Jungle
-            listOf(AnimalPuzzlePiece(1, "Sư tử", "🦁"), AnimalPuzzlePiece(2, "Voi con", "🐘"), AnimalPuzzlePiece(3, "Hươu cao cổ", "🦒"), AnimalPuzzlePiece(4, "Khỉ con", "🐒")),
+            listOf(AnimalPuzzlePiece(1, "Lion", "🦁"), AnimalPuzzlePiece(2, "Elephant", "🐘"), AnimalPuzzlePiece(3, "Giraffe", "🦒"), AnimalPuzzlePiece(4, "Monkey", "🐒")),
             // Level 2: Farm
-            listOf(AnimalPuzzlePiece(1, "Bò sữa", "🐄"), AnimalPuzzlePiece(2, "Chú heo", "🐖"), AnimalPuzzlePiece(3, "Cừu con", "🐑"), AnimalPuzzlePiece(4, "Gà trống", "🐓")),
+            listOf(AnimalPuzzlePiece(1, "Cow", "🐄"), AnimalPuzzlePiece(2, "Pig", "🐖"), AnimalPuzzlePiece(3, "Sheep", "🐑"), AnimalPuzzlePiece(4, "Rooster", "🐓")),
             // Level 3: Ocean
-            listOf(AnimalPuzzlePiece(1, "Cá voi", "🐳"), AnimalPuzzlePiece(2, "Cá heo", "🐬"), AnimalPuzzlePiece(3, "Bạch tuộc", "🐙"), AnimalPuzzlePiece(4, "Cua biển", "🦀")),
+            listOf(AnimalPuzzlePiece(1, "Whale", "🐳"), AnimalPuzzlePiece(2, "Dolphin", "🐬"), AnimalPuzzlePiece(3, "Octopus", "🐙"), AnimalPuzzlePiece(4, "Crab", "🦀")),
             // Level 4: Forest
-            listOf(AnimalPuzzlePiece(1, "Gấu nâu", "🐻"), AnimalPuzzlePiece(2, "Cáo đỏ", "🦊"), AnimalPuzzlePiece(3, "Thỏ trắng", "🐇"), AnimalPuzzlePiece(4, "Sóc con", "🐿️")),
+            listOf(AnimalPuzzlePiece(1, "Bear", "🐻"), AnimalPuzzlePiece(2, "Fox", "🦊"), AnimalPuzzlePiece(3, "Rabbit", "🐇"), AnimalPuzzlePiece(4, "Squirrel", "🐿️")),
             // Level 5: Pets
-            listOf(AnimalPuzzlePiece(1, "Cún con", "🐶"), AnimalPuzzlePiece(2, "Mèo con", "🐱"), AnimalPuzzlePiece(3, "Chuột hamster", "🐹"), AnimalPuzzlePiece(4, "Vẹt xanh", "🦜")),
+            listOf(AnimalPuzzlePiece(1, "Puppy", "🐶"), AnimalPuzzlePiece(2, "Kitten", "🐱"), AnimalPuzzlePiece(3, "Hamster", "🐹"), AnimalPuzzlePiece(4, "Parrot", "🦜")),
             // Level 6: Birds
-            listOf(AnimalPuzzlePiece(1, "Cú mèo", "🦉"), AnimalPuzzlePiece(2, "Hồng hạc", "🦩"), AnimalPuzzlePiece(3, "Đại bàng", "🦅"), AnimalPuzzlePiece(4, "Vịt con", "🦆")),
+            listOf(AnimalPuzzlePiece(1, "Owl", "🦉"), AnimalPuzzlePiece(2, "Flamingo", "🦩"), AnimalPuzzlePiece(3, "Eagle", "🦅"), AnimalPuzzlePiece(4, "Duck", "🦆")),
             // Level 7: Insects
-            listOf(AnimalPuzzlePiece(1, "Bướm hoa", "🦋"), AnimalPuzzlePiece(2, "Ong mật", "🐝"), AnimalPuzzlePiece(3, "Bọ rùa", "🐞"), AnimalPuzzlePiece(4, "Ốc sên", "🐌")),
+            listOf(AnimalPuzzlePiece(1, "Butterfly", "🦋"), AnimalPuzzlePiece(2, "Bee", "🐝"), AnimalPuzzlePiece(3, "Ladybug", "🐞"), AnimalPuzzlePiece(4, "Snail", "🐌")),
             // Level 8: Polar Cold
-            listOf(AnimalPuzzlePiece(1, "Chim cánh cụt", "🐧"), AnimalPuzzlePiece(2, "Gấu bắc cực", "🐻‍❄️"), AnimalPuzzlePiece(3, "Hải cẩu", "🦭"), AnimalPuzzlePiece(4, "Tuần lộc", "🦌")),
+            listOf(AnimalPuzzlePiece(1, "Penguin", "🐧"), AnimalPuzzlePiece(2, "Polar Bear", "🐻‍❄️"), AnimalPuzzlePiece(3, "Seal", "🦭"), AnimalPuzzlePiece(4, "Reindeer", "🦌")),
             // Level 9: Safari
-            listOf(AnimalPuzzlePiece(1, "Ngựa vằn", "🦓"), AnimalPuzzlePiece(2, "Hà mã", "🦛"), AnimalPuzzlePiece(3, "Tê giác", "🦏"), AnimalPuzzlePiece(4, "Báo gấm", "🐆")),
+            listOf(AnimalPuzzlePiece(1, "Zebra", "🦓"), AnimalPuzzlePiece(2, "Hippo", "🦛"), AnimalPuzzlePiece(3, "Rhino", "🦏"), AnimalPuzzlePiece(4, "Leopard", "🐆")),
             // Level 10: Dinosaurs
-            listOf(AnimalPuzzlePiece(1, "Khủng long T-Rex", "🦖"), AnimalPuzzlePiece(2, "Khủng long cổ dài", "🦕"), AnimalPuzzlePiece(3, "Rồng lửa", "🐉"), AnimalPuzzlePiece(4, "Trứng khủng long", "🥚")),
+            listOf(AnimalPuzzlePiece(1, "T-Rex", "🦖"), AnimalPuzzlePiece(2, "Brontosaurus", "🦕"), AnimalPuzzlePiece(3, "Dragon", "🐉"), AnimalPuzzlePiece(4, "Dino Egg", "🥚")),
             // Level 11: Cute Reptiles & Amphibians
-            listOf(AnimalPuzzlePiece(1, "Ếch xanh", "🐸"), AnimalPuzzlePiece(2, "Rùa biển", "🐢"), AnimalPuzzlePiece(3, "Tắc kè", "🦎"), AnimalPuzzlePiece(4, "Cá sấu", "🐊")),
+            listOf(AnimalPuzzlePiece(1, "Frog", "🐸"), AnimalPuzzlePiece(2, "Turtle", "🐢"), AnimalPuzzlePiece(3, "Lizard", "🦎"), AnimalPuzzlePiece(4, "Crocodile", "🐊")),
             // Level 12: Fantasy & Magic
-            listOf(AnimalPuzzlePiece(1, "Kỳ lân", "🦄"), AnimalPuzzlePiece(2, "Gấu trúc", "🐼"), AnimalPuzzlePiece(3, "Koala", "🐨"), AnimalPuzzlePiece(4, "Hổ con", "🐯"))
+            listOf(AnimalPuzzlePiece(1, "Unicorn", "🦄"), AnimalPuzzlePiece(2, "Panda", "🐼"), AnimalPuzzlePiece(3, "Koala", "🐨"), AnimalPuzzlePiece(4, "Tiger", "🐯"))
         )
     }
 
@@ -103,13 +103,13 @@ fun AnimalPuzzleScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🧩 Ghép Đôi Động Vật",
+                        text = "🧩 Animal Puzzle",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF78350F)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFFD97706)

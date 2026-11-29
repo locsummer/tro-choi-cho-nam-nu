@@ -5,18 +5,18 @@ struct FeedAnimalGameView: View {
     
     let totalLevels = 12
     let levelPairs: [[(id: Int, animalName: String, animalEmoji: String, foodName: String, foodEmoji: String)]] = [
-        [(1, "Khỉ", "🐒", "Chuối", "🍌"), (2, "Thỏ", "🐇", "Cà rốt", "🥕")],
-        [(1, "Mèo", "🐱", "Cá", "🐟"), (2, "Cún", "🐶", "Xương", "🍖")],
-        [(1, "Gấu trúc", "🐼", "Tre trúc", "🎋"), (2, "Chuột", "🐭", "Phô mai", "🧀")],
-        [(1, "Bò sữa", "🐄", "Bó cỏ", "🌾"), (2, "Gấu nâu", "🐻", "Mật ong", "🍯")],
-        [(1, "Chim non", "🐦", "Sâu bọ", "🐛"), (2, "Voi con", "🐘", "Quả táo", "🍎")],
-        [(1, "Khỉ", "🐒", "Chuối", "🍌"), (2, "Thỏ", "🐇", "Cà rốt", "🥕"), (3, "Mèo", "🐱", "Cá", "🐟")],
-        [(1, "Cún", "🐶", "Xương", "🍖"), (2, "Gấu trúc", "🐼", "Tre", "🎋"), (3, "Chuột", "🐭", "Phô mai", "🧀")],
-        [(1, "Chú ngựa", "🐎", "Cà rốt", "🥕"), (2, "Sóc con", "🐿️", "Hạt dẻ", "🌰"), (3, "Bướm", "🦋", "Mật hoa", "🌸")],
-        [(1, "Ếch cốm", "🐸", "Ruồi", "🪰"), (2, "Vịt con", "🦆", "Bánh mì", "🍞"), (3, "Hải cẩu", "🦭", "Cá", "🐟")],
-        [(1, "Khỉ", "🐒", "Chuối", "🍌"), (2, "Mèo", "🐱", "Cá", "🐟"), (3, "Cún", "🐶", "Xương", "🍖"), (4, "Thỏ", "🐇", "Cà rốt", "🥕")],
-        [(1, "Gấu", "🐻", "Mật ong", "🍯"), (2, "Chuột", "🐭", "Phô mai", "🧀"), (3, "Bò", "🐄", "Cỏ", "🌾"), (4, "Chim", "🐦", "Sâu", "🐛")],
-        [(1, "Sư tử", "🦁", "Thịt đùi", "🥩"), (2, "Voi", "🐘", "Dưa hấu", "🍉"), (3, "Gấu trúc", "🐼", "Trúc", "🎋"), (4, "Khỉ", "🐒", "Chuối", "🍌")]
+        [(1, "Monkey", "🐒", "Banana", "🍌"), (2, "Rabbit", "🐇", "Carrot", "🥕")],
+        [(1, "Cat", "🐱", "Fish", "🐟"), (2, "Puppy", "🐶", "Bone", "🍖")],
+        [(1, "Panda", "🐼", "Bamboo", "🎋"), (2, "Mouse", "🐭", "Cheese", "🧀")],
+        [(1, "Cow", "🐄", "Grass", "🌾"), (2, "Bear", "🐻", "Honey", "🍯")],
+        [(1, "Bird", "🐦", "Worm", "🐛"), (2, "Elephant", "🐘", "Apple", "🍎")],
+        [(1, "Monkey", "🐒", "Banana", "🍌"), (2, "Rabbit", "🐇", "Carrot", "🥕"), (3, "Cat", "🐱", "Fish", "🐟")],
+        [(1, "Puppy", "🐶", "Bone", "🍖"), (2, "Panda", "🐼", "Bamboo", "🎋"), (3, "Mouse", "🐭", "Cheese", "🧀")],
+        [(1, "Horse", "🐎", "Carrot", "🥕"), (2, "Squirrel", "🐿️", "Acorn", "🌰"), (3, "Butterfly", "🦋", "Nectar", "🌸")],
+        [(1, "Frog", "🐸", "Fly", "🪰"), (2, "Duck", "🦆", "Bread", "🍞"), (3, "Seal", "🦭", "Fish", "🐟")],
+        [(1, "Monkey", "🐒", "Banana", "🍌"), (2, "Cat", "🐱", "Fish", "🐟"), (3, "Puppy", "🐶", "Bone", "🍖"), (4, "Rabbit", "🐇", "Carrot", "🥕")],
+        [(1, "Bear", "🐻", "Honey", "🍯"), (2, "Mouse", "🐭", "Cheese", "🧀"), (3, "Cow", "🐄", "Grass", "🌾"), (4, "Bird", "🐦", "Worm", "🐛")],
+        [(1, "Lion", "🦁", "Meat", "🥩"), (2, "Elephant", "🐘", "Watermelon", "🍉"), (3, "Panda", "🐼", "Bamboo", "🎋"), (4, "Monkey", "🐒", "Banana", "🍌")]
     ]
     
     @State private var currentLevel: Int = 1
@@ -50,10 +50,10 @@ struct FeedAnimalGameView: View {
                     Spacer()
                     
                     VStack(spacing: 2) {
-                        Text("🍖 Bé Cho Thú Ăn")
+                        Text("🍖 Feed Animals")
                             .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundColor(Color(red: 0.45, green: 0.35, blue: 0.1))
-                        Text("Màn \(currentLevel) / \(totalLevels)")
+                        Text("Level \(currentLevel) / \(totalLevels)")
                             .font(.caption.bold())
                             .foregroundColor(.orange)
                     }

@@ -55,14 +55,14 @@ fun ParentalGateDialog(
                     )
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(
-                        text = "Dành Cho Phụ Huynh",
+                        text = "For Parents",
                         fontWeight = FontWeight.Bold,
                         fontSize = 20.sp
                     )
                 }
 
                 Text(
-                    text = "Vui lòng giải phép tính sau để tiếp tục:",
+                    text = "Please solve this math problem to continue:",
                     fontSize = 14.sp,
                     color = Color.Gray
                 )
@@ -88,7 +88,7 @@ fun ParentalGateDialog(
 
                 if (isError) {
                     Text(
-                        text = "Chưa chính xác, thử lại nhé!",
+                        text = "Incorrect, please try again!",
                         color = Color.Red,
                         fontSize = 12.sp
                     )
@@ -172,7 +172,7 @@ fun ParentalGateDialog(
                 }
 
                 TextButton(onClick = onDismiss) {
-                    Text("Hủy", color = Color.Gray)
+                    Text("Cancel", color = Color.Gray)
                 }
             }
         }

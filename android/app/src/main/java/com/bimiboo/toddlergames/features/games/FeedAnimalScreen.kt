@@ -38,18 +38,18 @@ fun FeedAnimalScreen(onBack: () -> Unit) {
 
     val levelPairs = remember {
         listOf(
-            listOf(AnimalFoodPair(1, "Khỉ", "🐒", "Chuối", "🍌"), AnimalFoodPair(2, "Thỏ", "🐇", "Cà rốt", "🥕")),
-            listOf(AnimalFoodPair(1, "Mèo", "🐱", "Cá", "🐟"), AnimalFoodPair(2, "Cún", "🐶", "Xương", "🍖")),
-            listOf(AnimalFoodPair(1, "Gấu trúc", "🐼", "Tre trúc", "🎋"), AnimalFoodPair(2, "Chuột", "🐭", "Phô mai", "🧀")),
-            listOf(AnimalFoodPair(1, "Bò sữa", "🐄", "Bó cỏ", "🌾"), AnimalFoodPair(2, "Gấu nâu", "🐻", "Mật ong", "🍯")),
-            listOf(AnimalFoodPair(1, "Chim non", "🐦", "Sâu bọ", "🐛"), AnimalFoodPair(2, "Voi con", "🐘", "Quả táo", "🍎")),
-            listOf(AnimalFoodPair(1, "Khỉ", "🐒", "Chuối", "🍌"), AnimalFoodPair(2, "Thỏ", "🐇", "Cà rốt", "🥕"), AnimalFoodPair(3, "Mèo", "🐱", "Cá", "🐟")),
-            listOf(AnimalFoodPair(1, "Cún", "🐶", "Xương", "🍖"), AnimalFoodPair(2, "Gấu trúc", "🐼", "Tre", "🎋"), AnimalFoodPair(3, "Chuột", "🐭", "Phô mai", "🧀")),
-            listOf(AnimalFoodPair(1, "Chú ngựa", "🐎", "Cà rốt", "🥕"), AnimalFoodPair(2, "Sóc con", "🐿️", "Hạt dẻ", "🌰"), AnimalFoodPair(3, "Bướm", "🦋", "Mật hoa", "🌸")),
-            listOf(AnimalFoodPair(1, "Ếch cốm", "🐸", "Ruồi", "🪰"), AnimalFoodPair(2, "Vịt con", "🦆", "Bánh mì", "🍞"), AnimalFoodPair(3, "Hải cẩu", "🦭", "Cá", "🐟")),
-            listOf(AnimalFoodPair(1, "Khỉ", "🐒", "Chuối", "🍌"), AnimalFoodPair(2, "Mèo", "🐱", "Cá", "🐟"), AnimalFoodPair(3, "Cún", "🐶", "Xương", "🍖"), AnimalFoodPair(4, "Thỏ", "🐇", "Cà rốt", "🥕")),
-            listOf(AnimalFoodPair(1, "Gấu", "🐻", "Mật ong", "🍯"), AnimalFoodPair(2, "Chuột", "🐭", "Phô mai", "🧀"), AnimalFoodPair(3, "Bò", "🐄", "Cỏ", "🌾"), AnimalFoodPair(4, "Chim", "🐦", "Sâu", "🐛")),
-            listOf(AnimalFoodPair(1, "Sư tử", "🦁", "Thịt đùi", "🥩"), AnimalFoodPair(2, "Voi", "🐘", "Dưa hấu", "🍉"), AnimalFoodPair(3, "Gấu trúc", "🐼", "Trúc", "🎋"), AnimalFoodPair(4, "Khỉ", "🐒", "Chuối", "🍌"))
+            listOf(AnimalFoodPair(1, "Monkey", "🐒", "Banana", "🍌"), AnimalFoodPair(2, "Rabbit", "🐇", "Carrot", "🥕")),
+            listOf(AnimalFoodPair(1, "Cat", "🐱", "Fish", "🐟"), AnimalFoodPair(2, "Puppy", "🐶", "Bone", "🍖")),
+            listOf(AnimalFoodPair(1, "Panda", "🐼", "Bamboo", "🎋"), AnimalFoodPair(2, "Mouse", "🐭", "Cheese", "🧀")),
+            listOf(AnimalFoodPair(1, "Cow", "🐄", "Grass", "🌾"), AnimalFoodPair(2, "Bear", "🐻", "Honey", "🍯")),
+            listOf(AnimalFoodPair(1, "Bird", "🐦", "Worm", "🐛"), AnimalFoodPair(2, "Elephant", "🐘", "Apple", "🍎")),
+            listOf(AnimalFoodPair(1, "Monkey", "🐒", "Banana", "🍌"), AnimalFoodPair(2, "Rabbit", "🐇", "Carrot", "🥕"), AnimalFoodPair(3, "Cat", "🐱", "Fish", "🐟")),
+            listOf(AnimalFoodPair(1, "Puppy", "🐶", "Bone", "🍖"), AnimalFoodPair(2, "Panda", "🐼", "Bamboo", "🎋"), AnimalFoodPair(3, "Mouse", "🐭", "Cheese", "🧀")),
+            listOf(AnimalFoodPair(1, "Horse", "🐎", "Carrot", "🥕"), AnimalFoodPair(2, "Squirrel", "🐿️", "Acorn", "🌰"), AnimalFoodPair(3, "Butterfly", "🦋", "Nectar", "🌸")),
+            listOf(AnimalFoodPair(1, "Frog", "🐸", "Fly", "🪰"), AnimalFoodPair(2, "Duck", "🦆", "Bread", "🍞"), AnimalFoodPair(3, "Seal", "🦭", "Fish", "🐟")),
+            listOf(AnimalFoodPair(1, "Monkey", "🐒", "Banana", "🍌"), AnimalFoodPair(2, "Cat", "🐱", "Fish", "🐟"), AnimalFoodPair(3, "Puppy", "🐶", "Bone", "🍖"), AnimalFoodPair(4, "Rabbit", "🐇", "Carrot", "🥕")),
+            listOf(AnimalFoodPair(1, "Bear", "🐻", "Honey", "🍯"), AnimalFoodPair(2, "Mouse", "🐭", "Cheese", "🧀"), AnimalFoodPair(3, "Cow", "🐄", "Grass", "🌾"), AnimalFoodPair(4, "Bird", "🐦", "Worm", "🐛")),
+            listOf(AnimalFoodPair(1, "Lion", "🦁", "Meat", "🥩"), AnimalFoodPair(2, "Elephant", "🐘", "Watermelon", "🍉"), AnimalFoodPair(3, "Panda", "🐼", "Bamboo", "🎋"), AnimalFoodPair(4, "Monkey", "🐒", "Banana", "🍌"))
         )
     }
 
@@ -101,13 +101,13 @@ fun FeedAnimalScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🍖 Bé Cho Thú Ăn",
+                        text = "🍖 Feed Animals",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF854D0E)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFFCA8A04)
@@ -213,7 +213,7 @@ fun FeedAnimalScreen(onBack: () -> Unit) {
                                                     showCelebration = true
                                                 }
                                             } else {
-                                                // SAI: Báo đỏ, âm thanh lỗi, rung và bật về vị trí cũ để làm lại
+                                                // WRONG: Highlight red, play error sound, vibrate, and snap back to try again
                                                 soundManager.playError()
                                                 errorFoodId = food.id
                                                 coroutineScope.launch {

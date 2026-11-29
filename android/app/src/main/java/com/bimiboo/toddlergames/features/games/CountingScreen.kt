@@ -101,13 +101,13 @@ fun CountingScreen(onBack: () -> Unit) {
 
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
-                        text = "🎈 Bé Học Đếm",
+                        text = "🎈 Counting",
                         fontWeight = FontWeight.Black,
                         fontSize = 18.sp,
                         color = Color(0xFF581C87)
                     )
                     Text(
-                        text = "Màn $currentLevel / $totalLevels",
+                        text = "Level $currentLevel / $totalLevels",
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFF9333EA)
@@ -136,7 +136,7 @@ fun CountingScreen(onBack: () -> Unit) {
                 elevation = CardDefaults.cardElevation(4.dp)
             ) {
                 Text(
-                    text = "Đã đếm: $countedCount / $targetCount",
+                    text = "Counted: $countedCount / $targetCount",
                     fontSize = 22.sp,
                     fontWeight = FontWeight.Black,
                     color = Color(0xFF8B5CF6),
@@ -188,7 +188,7 @@ fun CountingScreen(onBack: () -> Unit) {
             }
 
             Text(
-                text = "Chạm vào từng hình để đếm nhé! 👇",
+                text = "Tap each item to count! 👇",
                 fontSize = 13.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Color.Gray,
